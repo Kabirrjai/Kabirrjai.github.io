@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A090D" />
+  <title>دوره‌ی موشن دیزاین | ساخت موشن گرافیک با هوش مصنوعی — کبیر (kabirj_ai)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Scroll Progress Line -->
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Minimal Ambient Light -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+
+  <!-- 1. Sticky Top Countdown Bar -->
+  <div class="top-bar" role="region" aria-label="شمارش معکوس پیش‌فروش">
+    <div class="top-bar-inner">
+      <span id="topBarCountdown" class="countdown-pill" aria-live="polite">۰۰:۰۰:۰۰:۰۰</span>
+      <span id="topBarLabel" class="top-bar-label">تا پایان قیمت پیش‌فروش</span>
+    </div>
+  </div>
+
+  <!-- 2. Hero Section -->
+  <header id="hero" class="hero">
+    <div class="container">
+      <div id="heroBadge" class="hero-badge"></div>
+      <h1 id="heroTitle" class="hero-title"></h1>
+      <p id="heroSubtitle" class="hero-subtitle"></p>
+
+      <div id="heroReels" class="hero-reels" aria-label="نمونه‌کارهای ویدیویی عمودی"></div>
+
+      <div class="hero-cta-wrap">
+        <button type="button" id="heroCtaBtn" class="btn-primary"></button>
+        <p id="heroSubNote" class="hero-subnote"></p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. What You Learn (6 Feature Cards) -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div id="featuresEyebrow" class="eyebrow"></div>
+          <h2 id="featuresTitle" class="section-title"></h2>
+        </div>
+        <div id="featuresGrid" class="features-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Styles Gallery -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div id="galleryEyebrow" class="eyebrow"></div>
+          <h2 id="galleryTitle" class="section-title"></h2>
+          <p id="gallerySub" class="section-sub"></p>
+        </div>
+
+        <div id="galleryFilters" class="filter-bar" role="tablist" aria-label="فیلتر سبک‌های موشن گرافیک"></div>
+        <div id="galleryGrid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. How It Works (5 Timeline Steps) -->
+    <section id="how" class="section">
+      <div class="container container-narrow">
+        <div class="section-header reveal">
+          <div id="timelineEyebrow" class="eyebrow"></div>
+          <h2 id="timelineTitle" class="section-title"></h2>
+        </div>
+        <div id="timelineWrap" class="timeline-wrap">
+          <div class="timeline-track" aria-hidden="true">
+            <div id="timelineProgress" class="timeline-progress"></div>
+          </div>
+          <div id="timelineList" class="timeline"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Value Stack -->
+    <section id="value-stack" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div id="stackEyebrow" class="eyebrow"></div>
+          <h2 id="stackTitle" class="section-title"></h2>
+        </div>
+        <div id="stackList" class="stack-list"></div>
+      </div>
+    </section>
+
+    <!-- 7. Pricing Card -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="pricing-card reveal">
+          <div id="pricingEyebrow" class="eyebrow"></div>
+          <h2 id="pricingTitle" class="section-title" style="font-size: clamp(24px, 5.5vw, 34px);"></h2>
+
+          <div class="pricing-top-badges">
+            <span id="pricingCountdown" class="countdown-pill">۰۰:۰۰:۰۰:۰۰</span>
+            <span id="pricingCapacity" class="capacity-badge"></span>
+          </div>
+
+          <div class="price-row">
+            <span id="pricingOriginal" class="price-old"></span>
+            <span id="pricingSale" class="price-now"></span>
+            <span id="pricingCurrency" class="price-currency"></span>
+          </div>
+
+          <ul id="pricingChecks" class="pricing-checks"></ul>
+
+          <button type="button" id="pricingCtaBtn" class="btn-primary btn-full"></button>
+          <p id="pricingNote" class="pricing-note"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Instructor & Testimonials Slot -->
+    <section id="instructor" class="section">
+      <div class="container container-narrow">
+        <div class="glass-card instructor-grid reveal">
+          <div id="instructorAvatar" class="instructor-avatar"></div>
+          <div>
+            <div id="instructorEyebrow" class="eyebrow"></div>
+            <h2 id="instructorName" class="section-title" style="font-size: clamp(26px, 5.5vw, 34px);"></h2>
+            <div id="instructorRole" style="color: var(--orange-hi); font-size: 14px; font-weight: 700; margin: 4px 0 14px;"></div>
+            <div id="instructorBio" style="color: var(--text-2); font-size: 14px; display: flex; flex-direction: column; gap: 8px;"></div>
+            <div class="instructor-meta">
+              <div class="follower-pill">
+                <span id="instructorFollowers" style="color: var(--orange-hi);"></span>
+                <span id="instructorFollowersLabel" style="color: var(--text-2); font-weight: 500;"></span>
+              </div>
+              <a id="instructorIgLink" class="ig-link en" target="_blank" rel="noopener noreferrer"></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials-box reveal">
+          <h3 id="testimonialsTitle" style="margin: 0 0 6px; font-size: 16px; font-weight: 800;"></h3>
+          <p id="testimonialsPlaceholder" style="margin: 0; font-size: 13px; color: var(--muted);"></p>
+          <div id="testimonialsGrid" class="testimonials-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FAQ Accordion -->
+    <section id="faq" class="section">
+      <div class="container container-narrow">
+        <div class="section-header reveal">
+          <div id="faqEyebrow" class="eyebrow"></div>
+          <h2 id="faqTitle" class="section-title"></h2>
+        </div>
+        <div id="faqList" class="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- 10. Final CTA -->
+    <section id="final-cta" class="final-cta">
+      <div class="container container-narrow reveal">
+        <h2 id="finalCtaTitle" class="section-title"></h2>
+        <p id="finalCtaSub" class="section-sub"></p>
+        <div style="margin-top: 28px;">
+          <button type="button" id="finalCtaBtn" class="btn-primary"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <!-- Mobile Sticky Bottom CTA -->
+  <div id="mobileStickyCta" class="mobile-sticky-cta">
+    <button type="button" id="mobileStickyBtn" class="btn-primary btn-full" style="min-height: 48px; font-size: 15px;"></button>
+  </div>
+
+  <!-- Fullscreen Video / Style Lightbox Modal -->
+  <div id="lightboxModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="پیش‌نمایش تمام‌صفحه">
+    <div class="modal-panel lightbox-panel">
+      <button type="button" id="closeLightboxBtn" class="modal-close" aria-label="بستن">✕</button>
+      <div id="lightboxMediaWrap" style="position: relative; aspect-ratio: 9 / 16; background: #0A090D; max-height: 70vh; margin: 0 auto;"></div>
+      <div style="padding: 18px 20px;">
+        <span id="lightboxTag" class="reel-tag"></span>
+        <h3 id="lightboxTitle" style="margin: 10px 0 6px; font-size: 18px; font-weight: 800;"></h3>
+        <p id="lightboxDesc" style="margin: 0; font-size: 13px; color: var(--text-2);"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Waitlist Registration Modal -->
+  <div id="waitlistModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="فرم ثبت‌نام لیست انتظار">
+    <div class="modal-panel">
+      <button type="button" id="closeWaitlistBtn" class="modal-close" aria-label="بستن">✕</button>
+
+      <div id="waitlistFormView">
+        <div class="eyebrow">لیست انتظار پیش‌فروش</div>
+        <h3 id="waitlistModalTitle" style="margin: 0 0 8px; font-size: 20px; font-weight: 900;"></h3>
+        <p id="waitlistModalSub" style="margin: 0 0 20px; font-size: 13px; color: var(--text-2);"></p>
+
+        <form id="waitlistForm" novalidate>
+          <div class="form-group">
+            <label for="wlName" class="form-label">نام</label>
+            <input id="wlName" type="text" class="form-input" placeholder="اسمت رو بنویس" required />
+          </div>
+          <div class="form-group">
+            <label for="wlPhone" class="form-label">شماره موبایل</label>
+            <input id="wlPhone" type="tel" class="form-input en" placeholder="09123456789" required />
+          </div>
+          <div class="form-group">
+            <label for="wlIg" class="form-label">آیدی اینستاگرام</label>
+            <input id="wlIg" type="text" class="form-input en" placeholder="@your_id" required />
+          </div>
+          <div id="waitlistError" class="form-error"></div>
+          <button type="submit" class="btn-primary btn-full" style="margin-top: 8px;">ثبت در لیست انتظار</button>
+        </form>
+      </div>
+
+      <div id="waitlistSuccessView" style="display: none; text-align: center; padding: 14px 0;">
+        <div style="width: 52px; height: 52px; margin: 0 auto 14px; border-radius: 16px; background: rgba(255,140,50,0.14); border: 1px solid rgba(255,140,50,0.4); display: flex; align-items: center; justify-content: center; color: var(--orange-hi); font-size: 24px;">✓</div>
+        <h3 style="margin: 0 0 8px; font-size: 20px; font-weight: 900;">اسمت ثبت شد!</h3>
+        <p id="waitlistSuccessMsg" style="margin: 0 0 18px; font-size: 14px; color: var(--text-2);"></p>
+        <button type="button" id="waitlistDoneBtn" class="btn-primary btn-full">باشه، برگشت به صفحه</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
